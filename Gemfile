@@ -60,6 +60,7 @@ gem "kaminari", "~> 1.2.2"
 gem 'tzinfo-data', platforms: [:mingw, :mswin, :x64_mingw, :jruby]
 
 gem "dartsass-rails", "~> 0.5.1"
+gem "sass-embedded", "1.77.0" # last version with a prebuilt linux gem for Ruby 3.1
 # gem 'sass-rails', '~> 6.0.0'
 # gem 'sassc-rails', '~> 2.1.0'
 
